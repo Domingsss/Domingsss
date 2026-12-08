@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="João Eduardo — Data & Software Engineer | Python · SQL · Spark · Cloud · IA" width="100%" />
+  <img src="docs/assets/header.png" alt="João Eduardo — Data & Software Engineer | Python · SQL · Spark · Cloud · IA" width="100%" />
 </p>
 
 <p align="center">
