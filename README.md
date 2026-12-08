@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/header.png" alt="João Eduardo — Backend Developer | Java · Spring Boot · IA · SQL" width="100%" />
+  <img src="assets/header.png" alt="João Eduardo — Data & Software Engineer | Python · SQL · Spark · Cloud · IA" width="100%" />
 </p>
 
 <p align="center">
-  <em>Desenvolvedor Back-end · 🇧🇷 Rio de Janeiro, Brasil · Java, Kotlin, Spring Boot, IA & Integrações</em>
+  <em>Data &amp; Software Engineer · 🇧🇷 Rio de Janeiro, Brasil · Dados, Analytics, ETL, IA &amp; Back-end</em>
 </p>
 
 <p align="center">
-  <code>Java</code> • <code>Kotlin</code> • <code>Spring Boot</code> • <code>IA & Agentes</code> • <code>Python</code> • <code>SQL</code><br/>
-  <code>PostgreSQL</code> • <code>REST APIs</code> • <code>React</code> • <code>TypeScript</code> • <code>TOTVS Protheus (AdvPL/TLPP)</code>
+  <code>Python</code> • <code>Pandas</code> • <code>Apache Spark / PySpark</code> • <code>SQL (SQL Server / PostgreSQL)</code> • <code>ETL / ELT</code><br/>
+  <code>Power BI</code> • <code>Looker</code> • <code>AWS</code> • <code>Google Cloud (GCP / BigQuery)</code> • <code>IA &amp; Agentes</code> • <code>Java / TypeScript</code>
 </p>
 
 <p align="center">
@@ -22,17 +22,19 @@
 
 ### 🧠 Sobre mim
 
-- ⚙️ 1 ano de experiência com sistemas de **financeiro, logística e e-commerce** na:
-  - **ClimaRio**: varejista com **50+ filiais pelo Brasil**, atuando no back-end, bancos de dados **SQL**, **TOTVS Protheus (AdvPL / TLPP)** e integrações com **VTEX** e **ANYMARKET**.
-- 🛠️ Stack principal em **Java, Kotlin, Spring Boot** e **SQL**, desenvolvendo projetos com **IA** e **Python** (e base em **React / TypeScript** para prototipação).
-- 🇧🇷 Aberto a oportunidades como **Desenvolvedor Back-end** (remoto ou híbrido no RJ).
+- 📊 **1 ano de experiência** lidando com dados e sistemas críticos de **financeiro, logística, fiscal e e-commerce** na:
+  - **ClimaRio**: varejista com **50+ filiais pelo Brasil**, atuando com extração, cruzamento e auditoria de dados em **SQL Server**, integrações via **APIs REST (VTEX e ANYMARKET)** e rotinas no **ERP TOTVS Protheus (AdvPL / TLPP)**.
+- 🛠️ Foco atual em **Análise e Engenharia de Dados** com **Python (Pandas, PySpark), Apache Spark, SQL, Power BI, Looker, AWS e Google Cloud (GCP/BigQuery)**, unindo base sólida de **Engenharia de Software (Java, Kotlin, TypeScript)** e **IA**.
+- 🇧🇷 Aberto a oportunidades como **Analista de Dados / Engenheiro de Dados / Back-end** (remoto ou presencial/híbrido).
 
 ### 🛠️ Projetos em destaque
 
-- [**NOVA.AI**](https://github.com/Domingsss/NOVA.AI): projeto focado em **Inteligência Artificial** e automação em **Python**.
-- [**kodamode**](https://github.com/Domingsss/kodamode): plataforma open source gamificada de ensino de tecnologia com API REST, **PostgreSQL**, app Android em **Kotlin** e interface web em **React + TypeScript**.
-- [**EcliptoBot**](https://github.com/Domingsss/EcliptoBot): bot financeiro para Telegram em **Python** com persistência transacional em **SQLite**, migração automática de schema, relatórios agendados e suíte de testes unitários.
+- [**NOVA.AI**](https://github.com/Domingsss/NOVA.AI): assistente desktop com **IA híbrida (Gemini + Ollama local)**, agentes especialistas, rotinas em background, **SQLite** e suíte de testes em **Python**.
+- [**EcliptoBot**](https://github.com/Domingsss/EcliptoBot): bot financeiro para Telegram em **Python** com persistência transacional em **SQLite**, cálculo em centavos, migração automática de schema, relatórios agendados e testes unitários.
+- [**alertas_fraudes**](https://github.com/Domingsss/alertas_fraudes): pipeline em **Python** para análise de transações financeiras e geração de alertas de fraude a partir de bases CSV.
+- [**kodamode**](https://github.com/Domingsss/kodamode): plataforma open source em monorepo com API REST, **PostgreSQL**, app Android em **Kotlin**, interface web em **React + TypeScript** e CI no GitHub Actions.
+- [**jornada.dev**](https://github.com/Domingsss/jornada.dev): aplicação web em **TypeScript + Fastify + React + PostgreSQL (Supabase)** com validação estática e testes automatizados com **Vitest**.
 
 <p align="center">
-  <em>Construindo sistemas simples, testáveis e fáceis de manter.</em> ☕
+  <em>Transformando dados e regras de negócio em sistemas confiáveis, testáveis e escaláveis.</em> ☕
 </p>
