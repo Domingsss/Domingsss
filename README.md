@@ -1,39 +1,55 @@
 <p align="center">
-  <img src="docs/assets/header.png" alt="João Eduardo - Back-end Developer | Java · Kotlin · TypeScript · Python · Cloud" width="100%" />
+  <img src="docs/assets/header.png" alt="João Eduardo — Backend Developer" width="100%" />
 </p>
 
 <p align="center">
-  <em>Back-end Developer · 🇧🇷 Rio de Janeiro, Brasil · APIs REST, Arquitetura, Dados &amp; Cloud</em>
+  <em>Backend Developer · 🇧🇷 Rio de Janeiro, Brasil · Java & Spring Boot</em>
 </p>
 
 <p align="center">
-  <code>Java</code> • <code>Kotlin</code> • <code>TypeScript (Node.js / Fastify)</code> • <code>Python (Django / FastAPI)</code><br/>
-  <code>PostgreSQL</code> • <code>SQL Server</code> • <code>REST APIs</code> • <code>Docker</code> • <code>CI/CD</code> • <code>AWS &amp; GCP</code>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/domingsss/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:domingsss.dev@gmail.com"><img src="https://img.shields.io/badge/domingsss.dev@gmail.com-1B2632?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://joao-eduardo-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-8A6A3F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
-  <a href="https://www.instagram.com/domingsss/"><img src="https://img.shields.io/badge/Instagram-C23B5E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.linkedin.com/in/domingsss/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:domingsss.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-20232A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://joao-eduardo-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfólio-161B22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
+  </a>
 </p>
 
 ---
 
-### 🧠 Sobre mim
+### 👨‍💻 Sobre mim
 
-- 💻 **1 ano de experiência** desenvolvendo e sustentando integrações e sistemas críticos de **financeiro, logística, fiscal e e-commerce** na **ClimaRio** (varejista com **50+ filiais pelo Brasil**), atuando com **APIs REST (VTEX e ANYMARKET)**, **SQL Server**, regras de negócio e rotinas no **ERP TOTVS Protheus (AdvPL / TLPP)**.
-- 🛠️ Foco atual em **Desenvolvimento Back-end** com **Java, Kotlin, TypeScript (Node.js) e Python**, bancos relacionais (**PostgreSQL, SQL Server**), testes automatizados, **Docker**, **CI/CD** e **Cloud (AWS / GCP)**.
-- 🇧🇷 Aberto a oportunidades como **Desenvolvedor Back-end Júnior** (remoto ou presencial/híbrido).
+- 💼 **1 ano de experiência na ClimaRio**, trabalhando com integrações de e-commerce, APIs REST (VTEX e ANYMARKET), SQL Server e ERP TOTVS Protheus.
+- ☕ Foco em **Backend Java**, Spring Boot, bancos de dados relacionais e arquitetura de software.
+- 🚀 Planejando o **OrderFlow**, sistema de gestão de pedidos e estoque inspirado em desafios reais de e-commerce.
+- 🇧🇷 Aberto a oportunidades como **Desenvolvedor Backend Júnior**.
 
-### 🛠️ Projetos em destaque
+### 🛠️ Tech Stack
 
-- [**kodamode**](https://github.com/Domingsss/kodamode): plataforma open source em monorepo com **API REST**, **PostgreSQL**, app Android em **Kotlin**, interface web em **React + TypeScript** e CI no GitHub Actions.
-- [**jornada.dev**](https://github.com/Domingsss/jornada.dev): aplicação web em **TypeScript + Fastify + React + PostgreSQL (Supabase)** com validação estática e testes automatizados com **Vitest**.
-- [**projeto-lacrei**](https://github.com/Domingsss/projeto-lacrei): API back-end em **Python (Django / DRF)** com **PostgreSQL**, Docker, testes automatizados e pipeline de CI.
-- [**EcliptoBot**](https://github.com/Domingsss/EcliptoBot): bot financeiro para Telegram em **Python** com persistência transacional em **SQLite**, cálculo em centavos, migração automática de schema, relatórios agendados e testes unitários.
-- [**NOVA.AI**](https://github.com/Domingsss/NOVA.AI): assistente desktop com **IA híbrida (Gemini + Ollama local)**, agentes especialistas, rotinas em background, **SQLite** e suíte de testes em **Python**.
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,ts,nodejs,python,postgres&theme=dark" alt="Backend e bancos de dados"/>
+</p>
+
+**Tools & DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,postman,idea&theme=dark" alt="Ferramentas e DevOps"/>
+</p>
+
+### 📂 Projetos em destaque
+
+- [**kodamode**](https://github.com/Domingsss/kodamode) — Plataforma open source com API REST, Kotlin, React, PostgreSQL e CI/CD.
+- [**projeto-lacrei**](https://github.com/Domingsss/projeto-lacrei) — API REST com Django, PostgreSQL, Docker e testes automatizados.
+- [**jornada.dev**](https://github.com/Domingsss/jornada.dev) — Aplicação web com TypeScript, Fastify, React e PostgreSQL.
+- [**EcliptoBot**](https://github.com/Domingsss/EcliptoBot) — Bot financeiro com Python, SQLite e testes unitários.
+
+---
 
 <p align="center">
-  <em>Construindo APIs e sistemas back-end confiáveis, testáveis e escaláveis.</em> ☕
+  <em>Construindo soluções backend para problemas reais de negócio. ☕</em>
 </p>
